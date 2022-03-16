@@ -1,4 +1,4 @@
-# This is the Daily Standup wiki page
+# Daily Standup Wiki Page
 
 ## 03/16/2022
 
