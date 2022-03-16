@@ -30,7 +30,7 @@ Roadblocks:
 
 
 Alfred Do
-What you did last:
-What you are planning on doing today:
+What you did last: finished level 24 https://flexboxfroggy.com/
+What you are planning on doing today: work on trailhead from sales force
 Roadblocks:
 
