@@ -1,36 +1,36 @@
 This is the Daily Standup wiki page
 
-Chris Pavur
-What you did last:
-What you are planning on doing today:
-Roadblocks:
+Chris Pavur<br>
+What you did last:<br>
+What you are planning on doing today:<br>
+Roadblocks:<br>
 
 
-Nam Phan
-What you did last:
-What you are planning on doing today:
-Roadblocks:
+Nam Phan<br>
+What you did last:<br>
+What you are planning on doing today:<br>
+Roadblocks:<br>
 
-Mark Snyder
-What you did last:
-What you are planning on doing today:
-Roadblocks:
-
-
-Daniel Alcala
-What you did last:
-What you are planning on doing today:
-Roadblocks:
+Mark Snyder<br>
+What you did last:<br>
+What you are planning on doing today:<br>
+Roadblocks:<br>
 
 
-Johnny Tran
-What you did last:
-What you are planning on doing today:
-Roadblocks:
+Daniel Alcala<br>
+What you did last:<br>
+What you are planning on doing today:<br>
+Roadblocks:<br>
 
 
-Alfred Do
-What you did last: finished level 24 https://flexboxfroggy.com/
-What you are planning on doing today: work on trailhead from sales force
-Roadblocks:
+Johnny Tran<br>
+What you did last:<br>
+What you are planning on doing today:<br>
+Roadblocks:<br>
+
+
+Alfred Do <br>
+What you did last: finished level 24 https://flexboxfroggy.com/<br>
+What you are planning on doing today: work on trailhead from sales force<br>
+Roadblocks:<br>
 
