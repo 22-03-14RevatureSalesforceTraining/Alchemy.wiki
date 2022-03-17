@@ -36,9 +36,9 @@
 ## 03/17/2022
 
 **Chris Pavur**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** got started on github and github basics trailhead, reviewed html + css
+* **Plans for today:** finish rest of trailhead for github and github basic and get started on wireframe 
+* **Roadblocks:** no roadblocks
 
 **Nam Phan**
 * **What you did last:** 
@@ -46,24 +46,24 @@
 * **Roadblocks:** 
 
 **Mark Snyder**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** got flexbox froggy and quiz, started on wireframe
+* **Plans for today:** work on wireframe
+* **Roadblocks:** tried to make a branch for project 0
 
 **Daniel Alcala**
-* **What you did last:** 
-* **Plans for today:** 
-* Roadblocks:
+* **What you did last:** finish github trailhead, 
+* **Plans for today:** almost done with flexbox froggy, start on wireframe, review html + css notes
+* **Roadblocks:** understand basic html + css, but nothing real blocks
 
 **Johnny Tran**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:**
+* **What you did last:** git and github basics on trailhead, started a little on wireframe
+* **Plans for today:** finish wireframe
+* **Roadblocks:** none yet.
 
 **Alfred Do**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** worked more on github trailhead
+* **Plans for today:** wireframe
+* **Roadblocks:** nothing yet.
 
 ## 03/18/2022
 
