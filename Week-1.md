@@ -41,9 +41,9 @@
 * **Roadblocks:** no roadblocks
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** worked on wireframes, setup branch and personal kanban board for project 0. Added some items to group's kanban board.
+* **Plans for today:** work on wireframes and other parts of Project 0.
+* **Roadblocks:** none so far
 
 **Mark Snyder**
 * **What you did last:** got flexbox froggy and quiz, started on wireframe
@@ -64,6 +64,13 @@
 * **What you did last:** worked more on github trailhead
 * **Plans for today:** wireframe
 * **Roadblocks:** nothing yet.
+
+JS Modules
+Used for maintainability of js code and reusability.
+You can export single or multiple functions.
+You can import directly into an object using "as" keyword meaning alias.
+You can import and export default and specific functions.
+You can import a module using internal, external, and inline methods. You can import local
 
 ## 03/18/2022
 
