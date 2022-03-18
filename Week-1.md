@@ -65,19 +65,19 @@
 * **Plans for today:** wireframe
 * **Roadblocks:** nothing yet.
 
-JS Modules
-Used for maintainability of js code and reusability.
-You can export single or multiple functions.
-You can import directly into an object using "as" keyword meaning alias.
-You can import and export default and specific functions.
-You can import a module using internal, external, and inline methods. You can import local
+## JS Modules
+* Used for maintainability of js code and reusability.
+* You can export single or multiple functions.
+* You can import directly into an object using "as" keyword meaning alias.
+* You can import and export default and specific functions.
+* You can import a module using internal, external, and inline methods. You can import local
 
 ## 03/18/2022
 
 **Chris Pavur**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** finished trailhead for git and github basics, researched ARIA, and class notes
+* **Plans for today:** start on project 0
+* **Roadblocks:** No
 
 **Nam Phan**
 * **What you did last:** 
@@ -85,21 +85,31 @@ You can import a module using internal, external, and inline methods. You can im
 * **Roadblocks:** 
 
 **Mark Snyder**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** wireframe, and researching ARIA
+* **Plans for today:** start project 0
+* **Roadblocks:** github not letting him push
 
 **Daniel Alcala**
-* **What you did last:** 
-* **Plans for today:** 
-* Roadblocks:
+* **What you did last:** complete wireframe, researched ARIA
+* **Plans for today:** finish flexbox froggy, work on project 0
+* Roadblocks:** not currently
 
 **Johnny Tran**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:**
+* **What you did last:** finished wireframe, researched ARIA, started basic HTML for project 0
+* **Plans for today:** continuing on project 0
+* **Roadblocks:** no roadblocks
 
 **Alfred Do**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** finished trail assignment, and wireframe
+* **Plans for today:** work on project 0
+* **Roadblocks:** getting used to git
+
+## **ARIA research**
+* Chris: Tool used in HTML used for disabled people: Accessible Rich Internet Applications, uses technology like a screen reader, text to speech
+* Nam:
+* Mark: Same as Chris
+* Johnny: Similar to Chris and mark, 3 main components: roles, states, properties. Roles are similar to tags/attributes, images headings, otherwise for certain interfaces like navigation searches. States and properties: see if the information was checked/disabled. Properties like drag and drop, and relations.
+* Alfred: what everyone else said, for example, reads out text from a website, like a checklist, uses text to speech if tagged correctly. custom accessibility tags and elements if no native
+* Daniel: Same thing as everyone else, definition: accessible rich application for people with disabilities. website interactivity can be passed to assistive technologies if no natively ones are available.
+
+
