@@ -106,7 +106,7 @@
 
 ## **ARIA research**
 * Chris: Tool used in HTML used for disabled people: Accessible Rich Internet Applications, uses technology like a screen reader, text to speech
-* Nam: Same as everyone, uses roles to help assistive technologies identify elements of the web page that can be used in assistive technologies like speech-to-text
+* Nam: Same as everyone, uses roles to help assistive technologies identify elements of the web page that can be used in assistive technologies like -text-to-speech
 * Mark: Same as Chris
 * Johnny: Similar to Chris and mark, 3 main components: roles, states, properties. Roles are similar to tags/attributes, images headings, otherwise for certain interfaces like navigation searches. States and properties: see if the information was checked/disabled. Properties like drag and drop, and relations.
 * Alfred: what everyone else said, for example, reads out text from a website, like a checklist, uses text to speech if tagged correctly. custom accessibility tags and elements if no native
