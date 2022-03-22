@@ -55,31 +55,36 @@ Roadblocks: constant updates, first time working with javaScript
 -------------------------------------------------------------------------
 Chris Pavur
 
-What you did last:
-Plans for today:
-Roadblocks:
+What you did last: Finished P0, finished Powerpoint + uploaded all to branch in github
+Plans for today: Present project, review topics: javaScript
+Roadblocks: Ran out of time for last implementation of P0
+
 Nam Phan
 
-What you did last:
-Plans for today:
-Roadblocks:
+What you did last: Quizzes, P0, presentation
+Plans for today: go over previous materials, review on quizzes
+Roadblocks: None so far
+
 Mark Snyder
 
-What you did last:
-Plans for today:
-Roadblocks:
+What you did last: Quizzes, P0, presentation slides
+Plans for today: More trailhead + review quiz answers
+Roadblocks: None
+
 Daniel Alcala
 
-What you did last:
-Plans for today:
-Roadblocks:
+What you did last: Finished as much as I could for P0 given the time, finished presentation + slide deck.
+Plans for today: prepare for QC presentation, review notes
+Roadblocks: CSS + API for P0, timing 
+
 Johnny Tran
 
-What you did last:
-Plans for today:
-Roadblocks:
+What you did last: Finished quizzes, P0, presentation
+Plans for today: More trailhead badges, review quiz topics, QC presentation
+Roadblocks: None
+
 Alfred Do
 
-What you did last:
-Plans for today:
-Roadblocks:
+What you did last: P0, presentation
+Plans for today: present project 0 
+Roadblocks: None
