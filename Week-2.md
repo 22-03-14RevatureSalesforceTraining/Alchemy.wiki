@@ -105,48 +105,51 @@ Roadblocks: None
 -------------------------------------------------------------------------
 Chris Pavur
 
-What you did last:
+What you did last: Started Trailhead assignments, reviewed lecture notes
 
-Plans for today:
+Plans for today: Finishing trailhead
 
-Roadblocks:
+Roadblocks: None today
 
 Nam Phan
 
-What you did last:
+What you did last: salesforce admin trailhead (basics)
 
-Plans for today:
+Plans for today: continue trailheads + try to finish, study previous material
 
-Roadblocks:
+Roadblocks: None so far
 
 Mark Snyder
 
-What you did last:
+What you did last: Started trailheads
 
-Plans for today:
+Plans for today: Continue trailhead assignments
 
-Roadblocks:
+Roadblocks: None today
 
 Daniel Alcala
 
-What you did last:
+What you did last: Started trailhead (2 more to go)
 
-Plans for today:
+Plans for today: finish 2 trailheads, if time permits -> start QC study for week 2
 
-Roadblocks:
+Roadblocks: None
 
 Johnny Tran
 
-What you did last:
+What you did last: Started all 3 trailheads, finished one -> stated a javascript trailhead
 
-Plans for today:
+Plans for today: continue with trailhead assignments
 
-Roadblocks:
+Roadblocks: None
 
 Alfred Do
 
-What you did last:
+What you did last: trailhead assignments
 
-Plans for today:
+Plans for today: continuing trailhead assignments
 
-Roadblocks:
+Roadblocks: Just matter of learning and taking in all necessary info
+
+3/24/2022
+--------------------------------------------------------------------------------
