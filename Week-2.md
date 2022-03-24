@@ -155,48 +155,48 @@ Roadblocks: Just matter of learning and taking in all necessary info
 --------------------------------------------------------------------------------
 Chris Pavur
 
-What you did last:
+What you did last: Data modeling trailhead, more review
 
-Plans for today:
+Plans for today: Data modeling + others trail head
 
-Roadblocks:
+Roadblocks: 3rd part of trailhead not loading (Data modeling)
 
 Nam Phan
 
-What you did last:
+What you did last: Trailhead assignments + studied notes
 
-Plans for today:
+Plans for today: Couple more trail heads that he is interested in + assigned
 
-Roadblocks:
+Roadblocks: None so far
 
 Mark Snyder
 
-What you did last:
+What you did last: Completed data modeling trail head
 
-Plans for today:
+Plans for today: More trailheads + assigned trail heads
 
-Roadblocks:
+Roadblocks: None so far
 
 Daniel Alcala
 
-What you did last:
+What you did last: Started data modeling trailhead + lightning experience sales cloud
 
-Plans for today:
+Plans for today: Continue with trail heads, 1 on 1's, look into project if assigned
 
-Roadblocks:
+Roadblocks: None so far
 
 Johnny Tran
 
-What you did last:
+What you did last: Trailheads
 
-Plans for today:
+Plans for today: finishing trail heads
 
-Roadblocks:
+Roadblocks: Schema part of Data Modeling trail head acting funny, wont let full completion
 
 Alfred Do
 
-What you did last:
+What you did last: Trail head Data modeling
 
-Plans for today:
+Plans for today: More assigned trail head
 
-Roadblocks:
+Roadblocks: No roadblocks
