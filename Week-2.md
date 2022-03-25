@@ -200,3 +200,63 @@ What you did last: Trail head Data modeling
 Plans for today: More assigned trail head
 
 Roadblocks: No roadblocks
+
+3/25/2022
+------------------------------------------------------------------------
+
+Chris Pavur
+
+What you did last: Practiced coding, trailhead assignments
+
+Plans for today: Figure out trailhead roadblocks, learn more about REGEX & Vlookup
+
+Roadblocks: salesforce problems with logging in
+
+Nam Phan
+
+What you did last: Studied material, data security trailhead, REGEX & VLOOKUP research
+
+Plans for today: catch up with trailheads, headstart on project if assigned, study
+
+Roadblocks: No roadblocks
+
+Mark Snyder
+
+What you did last: Trailhead assignments, REGEX & VLOOKUP research
+
+Plans for today: more trailhead
+
+Roadblocks: None so far
+
+Daniel Alcala
+
+What you did last: Continued with Trail head assignments, still 3 more to do
+
+Plans for today: continue with trailhead assignments, 2+ hours after for continuing trailheads or studying
+
+Roadblocks: Time constraint
+
+Johnny Tran
+
+What you did last: trailhead modules
+
+Plans for today: finish up trailhead assignments (4 more)
+
+Roadblocks: No roadblocks
+
+Alfred Do
+
+What you did last: trailhead assignments
+
+Plans for today: continue trailheads
+
+Roadblocks: Time constraint
+
+REGEX: Compares a text field to a regular expression & returns TRUE if there is a match. Otherwise, it returns FALSE. A regular expression is a string is a string used to describe a format of a string according to certain syntax rules.
+                      USE: REGEX(text, regex_text)
+
+VLOOKUP: Returns a value by looking up a related value on a custom object similar to the VLOOKUP() EXCEL Function
+                      USE: VLOOKUP(field_to_return, field_on_lookup_object, lookup_value)
+                           field_to_return = the field that contains the value you want returned.
+                           field_on_lookup_object = the field on the related object that contains the value you want to match
+                           lookup_value = value you want to match
