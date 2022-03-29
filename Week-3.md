@@ -1,4 +1,4 @@
-3/28/2022
+# 3/28/2022
 
 Chris Pavur
 What you did last: Worked on trailhead badges, going over notes for QC. Met with teammates for QC studying.
@@ -30,7 +30,7 @@ What you did last: Worked on most of the trail head, took a lot of notes. to tog
 Plans for today: Finish up the last bit of trail head, start work on project 1.
 Roadblocks: N/A
 
-3/29/2022
+# 3/29/2022
 
 Chris Pavur
 What you did last: Did quizzes, documentation on Salesforce website.
