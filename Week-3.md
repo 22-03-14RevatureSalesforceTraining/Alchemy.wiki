@@ -29,3 +29,35 @@ Alfred Do
 What you did last: Worked on most of the trail head, took a lot of notes. to together with the group to study.
 Plans for today: Finish up the last bit of trail head, start work on project 1.
 Roadblocks: N/A
+
+3/29/2022
+
+Chris Pavur
+What you did last: Did quizzes, documentation on Salesforce website.
+Plans for today: Finishes Quizzes
+Roadblocks: N/A
+
+Nam Phan
+What you did last: Did quizzes, caught up on trailheads.
+Plans for today: Flow trailhead, reviewing, and project 1.
+Roadblocks: N/A
+
+Mark Snyder
+What you did last: Finished quizzes, worked on trailheads.
+Plans for today: ERD and project 1.
+Roadblocks: N/A
+
+Daniel Alcala
+What you did last: Finished some quizzes, some of the flow builders.
+Plans for today: finish quizzes, finish trailhead, work on project 1.
+Roadblocks: N/A
+
+Johnny Tran
+What you did last: Finished trailheads, did some of the quizzes.
+Plans for today: Finish quizzes, and work on ERD.
+Roadblocks: N/A
+
+Alfred Do
+What you did last: Some of the quizzes, finished flow builder.
+Plans for today: Finish last two modules, project 1, finish quizzes.
+Roadblocks: N/A
