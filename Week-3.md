@@ -61,3 +61,35 @@ Alfred Do
 What you did last: Some of the quizzes, finished flow builder.
 Plans for today: Finish last two modules, project 1, finish quizzes.
 Roadblocks: N/A
+
+# 3/30/2022
+
+Chris Pavur
+What you did last: Did badges, completed ERD, fixed up notes.
+Plans for today: Take what they said in QC and expand on it to work on Project 1.
+Roadblocks: N/A
+
+Nam Phan
+What you did last: ERD and a badgge
+Plans for today: Project 1 and study, if possible, badges.
+Roadblocks: N/A
+
+Mark Snyder
+What you did last: Completed ERD, work on badge he gave us.
+Plans for today: Change ERD, start on Project 1, study, trailhead badges.
+Roadblocks: N/A
+
+Daniel Alcala
+What you did last: Quizzes done, ERD done, another section of the trailhead for the badges.
+Plans for today: Focus more on badges.
+Roadblocks: How do we start the project? How do we show off Project 1?
+
+Johnny Tran
+What you did last: Finished quizzes, did ERD.
+Plans for today: Project 1, do trailhead he assigned.
+Roadblocks: N/A
+
+Alfred Do
+What you did last: Completed ERD and quizzes.
+Plans for today: Need to catch up on the trailheads, just a few more badges. Start on project 1.
+Roadblocks: N/A
