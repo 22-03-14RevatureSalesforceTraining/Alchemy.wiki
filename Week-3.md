@@ -93,3 +93,35 @@ Alfred Do
 What you did last: Completed ERD and quizzes.
 Plans for today: Need to catch up on the trailheads, just a few more badges. Start on project 1.
 Roadblocks: N/A
+
+3/31/2022
+
+Chris Pavur
+What you did last: Redid ERD, trail head badges. Looked over videos for project 1.
+Plans for today: Start project 1.
+Roadblocks: N/A
+
+Nam Phan
+What you did last: Looked over notes, looked over stuff for P1.
+Plans for today: Start P1, another trailhead badge, and more studying.
+Roadblocks: N/A
+
+Mark Snyder
+What you did last: Redo ERD based on 1 on 1 yesterday, finished all previous badges. Started P1.
+Plans for today: Work more on P1. Work more on admin cert.
+Roadblocks: N/A
+
+Daniel Alcala
+What you did last: Set up organization on project 1, and caught up on trailheads.
+Plans for today: Start setting up stuff for project 1, including data security.
+Roadblocks: N/A
+
+Johnny Tran
+What you did last: Finished the last of the trailhead assignments. Started new playground for project 1. 
+Plans for today: Make a playground with everything set. Look over more trailheads.
+Roadblocks: N/A
+
+Alfred Do
+What you did last: Fixed ERD, did trailhead assignments, looked over Project 1.
+Plans for today: Do more Project 1 with setting up playground.
+Roadblocks: N/A
