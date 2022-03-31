@@ -94,7 +94,7 @@ What you did last: Completed ERD and quizzes.
 Plans for today: Need to catch up on the trailheads, just a few more badges. Start on project 1.
 Roadblocks: N/A
 
-3/31/2022
+# 3/31/2022
 
 Chris Pavur
 What you did last: Redid ERD, trail head badges. Looked over videos for project 1.
