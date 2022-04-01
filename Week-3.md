@@ -125,3 +125,35 @@ Alfred Do
 What you did last: Fixed ERD, did trailhead assignments, looked over Project 1.
 Plans for today: Do more Project 1 with setting up playground.
 Roadblocks: N/A
+
+# 4/1/2022
+
+Chris Pavur
+What you did last: More trailheads, went over some of the notes from yesterday.
+Plans for today: Finish the rest of the trailhead and work on project 1.
+Roadblocks: N/A
+
+Nam Phan
+What you did last: Worked on badge and project 1.
+Plans for today: got one batch to finish, study.
+Roadblocks: N/A
+
+Mark Snyder
+What you did last: Finished the badge and set up kanban board for project 1.
+Plans for today: Work on project 1, and more trailhead badges.
+Roadblocks: N/A
+
+Daniel Alcala
+What you did last: Finished trailhead, made account for project 1.
+Plans for today: Keep going with project 1, do any trailheads
+Roadblocks: Still feel like not doing everything correctly.
+
+Johnny Tran
+What you did last: Finished trailheads, should be all caught up now.
+Plans for today: Work project 1.
+Roadblocks: N/A
+
+Alfred Do
+What you did last: Worked on trailheads and some on project 1.
+Plans for today: Get caught up on trailheads and work a lot on project 1.
+Roadblocks: N/A
