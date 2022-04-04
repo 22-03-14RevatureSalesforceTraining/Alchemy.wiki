@@ -1,4 +1,4 @@
-04/04/2022 
+## 04/04/2022 
 Chris Pavur
 What you did last:
 Plans for today:
@@ -29,7 +29,7 @@ What you did last:
 Plans for today:
 Roadblocks:
 
-04/05/2022 
+## 04/05/2022 
 Chris Pavur
 What you did last:
 Plans for today:
@@ -60,7 +60,7 @@ What you did last:
 Plans for today:
 Roadblocks:
 
-04/06/2022 
+## 04/06/2022 
 Chris Pavur
 What you did last:
 Plans for today:
@@ -91,7 +91,7 @@ What you did last:
 Plans for today:
 Roadblocks:
 
-04/07/2022 
+## 04/07/2022 
 Chris Pavur
 What you did last:
 Plans for today:
@@ -122,7 +122,7 @@ What you did last:
 Plans for today:
 Roadblocks:
 
-04/08/2022 
+## 04/08/2022 
 Chris Pavur
 What you did last:
 Plans for today:
