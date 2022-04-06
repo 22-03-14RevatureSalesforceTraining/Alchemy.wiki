@@ -74,34 +74,40 @@ Roadblocks: understanding the cohesiveness of salesforce
 
 ## 04/06/2022 
 Chris Pavur
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: finished P1
+Plans for today: quizzes and study for admin, go over what I didn't get done in P1
+Roadblocks: didn't understand some of the concepts on the project, time management.
 
 Nam Phan
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: worked on P1.
+Plans for today: study for the cert exam, quizzes, are flows presentation.
+Roadblocks: none
 
 Mark Snyder
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: Finished as much of P1 as I could.
+Plans for today: Take today's quizzes and prepare for the cert exam.
+Roadblocks: no blocks
 
 Daniel Alcala
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: worked on P1
+Plans for today: present, quizzes, study for cert
+Roadblocks: no road blocks
 
 Johnny Tran
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: finished P1
+Plans for today: quizzes, study for the cert exam, presentation for tomorrow
+Roadblocks: no blocks
 
 Alfred Do
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: worked on P1
+Plans for today: study for cert
+Roadblocks: time constraints.
 
 ## 04/07/2022 
 Chris Pavur
