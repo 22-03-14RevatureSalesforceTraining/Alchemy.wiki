@@ -111,34 +111,40 @@ Roadblocks: time constraints.
 
 ## 04/07/2022 
 Chris Pavur
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: studied, reviewed processes and process builder
+Plans for today: Present, quizzes, trialheads
+Roadblocks: no
 
 Nam Phan
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: did the flow stuff for the presentation
+Plans for today: Present, study for the exam, quizzes
+Roadblocks: no
 
 Mark Snyder
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: prepared for my part of the presentation
+Plans for today: study and quizzes
+Roadblocks: no
 
 Daniel Alcala
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: did my portion of the presentation and the quizzes
+Plans for today: quizzes and study
+Roadblocks:no 
 
 Johnny Tran
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: quizzes and presentations
+Plans for today: quizzes
+Roadblocks:no
 
 Alfred Do
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: worked on my part of the presentation
+Plans for today: study for exam and quizzes
+Roadblocks: no
 
 ## 04/08/2022 
 Chris Pavur
