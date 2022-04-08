@@ -148,31 +148,37 @@ Roadblocks: no
 
 ## 04/08/2022 
 Chris Pavur
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: worked on P! requirements, studied focus on force
+Plans for today: finish the quizzes, study for cert, and requirements for P1
+Roadblocks: no
 
 Nam Phan
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: focus on force exam, reviewed notes, setup for the remote exam
+Plans for today: study for cert exam, do another focus on force exam
+Roadblocks: no road blocks
 
 Mark Snyder
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: I studied for the cert exam this weekend.
+Plans for today: Study for the exam, and finish the parts of P1 that I need to do, and the quiz for today
+Roadblocks: none as of this moment.
 
 Daniel Alcala
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: focus on force study
+Plans for today: more studying, with at least 1 practice exam
+Roadblocks: none
 
 Johnny Tran
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: quizzes, focus on force exam
+Plans for today: more FOF exams, quiz and study
+Roadblocks: no blocks
 
 Alfred Do
-What you did last:
-Plans for today:
-Roadblocks:
+
+What you did last: studied for the exam
+Plans for today: quiz, study more 
+Roadblocks: no blocks
