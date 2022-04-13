@@ -65,34 +65,34 @@
 ## 04/13/2022
 
 **Chris Pavur**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Watched videos on Apex, reviewed notes on SQL and SOQL
+* **Plans for today:** Work on remaining Trailheads, work on P2
+* **Roadblocks:** None
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Reviewed material, practiced Apex
+* **Plans for today:** Do any assignments given, come up with P2 company
+* **Roadblocks:** None
 
 **Mark Snyder**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** More studying for ADM exam
+* **Plans for today:** More studying for ADM retake, do any assignments given
+* **Roadblocks:** None
 
 **Daniel Alcala**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Continued Reports&Dashboard Trailhead
+* **Plans for today:** Finish any old/new Trailheads, work on P2
+* **Roadblocks:** None
 
 **Johnny Tran**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Reviewed Apex
+* **Plans for today:** Practice more Apex
+* **Roadblocks:** None
 
 **Alfred Do**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Practiced more Apex, practiced for ADM retake
+* **Plans for today:** Do any assignments given, practice for ADM retake
+* **Roadblocks:** None
 
 ## 04/14/2022
 
