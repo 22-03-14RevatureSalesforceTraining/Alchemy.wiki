@@ -97,34 +97,34 @@
 ## 04/14/2022
 
 **Chris Pavur**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Reviewed notes, did Trailhead, watch Apex videos
+* **Plans for today:** Work on P2, studying
+* **Roadblocks:** None
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Worked on Trailhead badge, made burndown schedule for P2 and Kanban board
+* **Plans for today:** Setup 3 users for P2, finish the Trailhead, study
+* **Roadblocks:** None
 
 **Mark Snyder**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Worked on Trailhead badge, studied for ADM retake
+* **Plans for today:** Worked on Trailhead badge, studied for ADM retake
+* **Roadblocks:** None
 
 **Daniel Alcala**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Studied Apex notes, started Trailhead, worked on P2 ERD with team
+* **Plans for today:** Stay on top of materials, work more on P2
+* **Roadblocks:** None
 
 **Johnny Tran**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Studied and practiced Apex, started Trailhead, studied for ADM retake
+* **Plans for today:** Practice more Apex, finish Trailhead, study for ADM retake
+* **Roadblocks:** None
 
 **Alfred Do**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Studied for ADM retake
+* **Plans for today:** Work on P2
+* **Roadblocks:** None
 
 ## 04/15/2022
 
