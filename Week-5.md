@@ -129,31 +129,31 @@
 ## 04/15/2022
 
 **Chris Pavur**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Reviewed Apex, SOQL, and SOSL notes, studied for ADM retake
+* **Plans for today:** Work on P2
+* **Roadblocks:** None
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Practice with Apex, SOQL and DML, Object level security for users and profiles
+* **Plans for today:** Do custom app and custom home page for P2, any assignments for today
+* **Roadblocks:** Haven't figured how to do store page
 
 **Mark Snyder**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Finished initial Apex Trailhead, studied for ADM retake
+* **Plans for today:** Create P2 objects, work on Trailheads, study and schedule ADM retake
+* **Roadblocks:** None
 
 **Daniel Alcala**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Apex group assignment, worked on P2
+* **Plans for today:** Work on P2, study Trailhead and Apex
+* **Roadblocks:** None
 
 **Johnny Tran**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Worked on P2, Apex group assignment
+* **Plans for today:** Work on P2, study for ADM retake
+* **Roadblocks:** None
 
 **Alfred Do**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Study for ADM retake
+* **Plans for today:** Pick up more tasks for P2, practice Apex
+* **Roadblocks:** None
