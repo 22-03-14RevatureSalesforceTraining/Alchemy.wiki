@@ -1,9 +1,9 @@
 # 4-18-22
 
 ## Chris Pavur
-## What you did last: Met up with team to study for qc and studied for adm retake
-## Plans for today: get through qc and work on p2
-## Roadblocks: none
+* What you did last: Met up with team to study for qc and studied for adm retake
+* Plans for today: get through qc and work on p2
+* Roadblocks: none
 
 ## Mark Snyder
 ## What you did last: Worked on P2, studied for qc, and studied for retake adm 1
