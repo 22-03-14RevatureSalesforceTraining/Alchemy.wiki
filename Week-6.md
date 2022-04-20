@@ -62,4 +62,38 @@
 * Plans for today: Complete Apex trigger/autolaunch flow, quizzes
 * Roadblocks: none
 
+# 4-20-22
+
+## Chris Pavur
+* What you did last: Worked on p2, quizzes, and studying for ADM cert
+* Plans for today: finish more of p2 and preparing for ADM cert
+* Roadblocks: none
+
+## Mark Snyder
+* What you did last: Worked on Trigger for P2 and studied for ADM cert
+* Plans for today: continue trigger and more studying for retake
+* Roadblocks: none
+
+## Daniel Alcala
+* What you did last: Practiced Apex Triggers and trailheads
+* Plans for today: More practicing triggers and finish some more trailheads
+* Roadblocks: none
+
+## Johnny Tran
+* What you did last: Worked on assigned trailheads, started on apex trigger
+* Plans for today: finish apex trigger and remaining trailheads
+* Roadblocks: none
+
+## Alfred Do
+* What you did last: Studied for ADM cert and did quizzes
+* Plans for today: finish more trailheads that were assigned
+* Roadblocks: none
+
+## Nam Phan
+* What you did last: Studied material, started on visualforce page, apex trigger
+* Plans for today: finish visualforce page, trigger, pickup new p2 requirement 
+* Roadblocks: none
+
+
+
 
