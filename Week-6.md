@@ -94,6 +94,37 @@
 * Plans for today: finish visualforce page, trigger, pickup new p2 requirement 
 * Roadblocks: none
 
+# 4-21-22
+
+## Chris Pavur
+* What you did last: Studied for ADM cert and worked on Trailheads assigned
+* Plans for today: Work on Trigger and VisualForce Page
+* Roadblocks: none
+
+## Mark Snyder
+* What you did last: Assigned Trailhead and studied more
+* Plans for today: Study some more and finish testing for Trigger on p2
+* Roadblocks: none
+
+## Daniel Alcala
+* What you did last: Worked on P2, worked on Trigger for p2
+* Plans for today: Work more on p2, trailhead for apex testing, intro to visualforce trailhead
+* Roadblocks: none
+
+## Johnny Tran
+* What you did last: Worked on assigned trailhead, finished apex trigger
+* Plans for today: make visual force page, look over platform events if time permits
+* Roadblocks: none
+
+## Alfred Do
+* What you did last: Studied for Adm Cert, completed trailheads
+* Plans for today: Work more on P2 and study more for ADM Cert
+* Roadblocks: none
+
+## Nam Phan
+* What you did last: Worked on Trigger, studied material covered, and worked on VisualForce Page
+* Plans for today:  Finish testing for Trigger and platform events
+* Roadblocks: none
 
 
 
