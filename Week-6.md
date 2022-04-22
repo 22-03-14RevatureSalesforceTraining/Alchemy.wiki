@@ -11,8 +11,8 @@
 * Roadblocks: none
 
 ## Daniel Alcala
-* What you did last:
-* Plans for today:
+* What you did last: Was at Jury duty this day
+* Plans for today: 
 * Roadblocks:
 
 ## Johnny Tran
@@ -126,5 +126,36 @@
 * Plans for today:  Finish testing for Trigger and platform events
 * Roadblocks: none
 
+# 4-22-22
+
+## Chris Pavur
+* What you did last: Worked on trigger for P2 and Studied for ADM cert
+* Plans for today: Take ADM exam tonight, work more on P2/Trigger/VF page
+* Roadblocks: none
+
+## Mark Snyder
+* What you did last: Studied for ADM cert retake
+* Plans for today: take ADM exam tonight then work on VisualForce page & testing for P2
+* Roadblocks: none
+
+## Daniel Alcala
+* What you did last: Started on Trigger and trigger testing trailhead/p2
+* Plans for today: finish trigger testing and recover VisualForce Lesson that was missed due to Jury duty
+* Roadblocks: none
+
+## Johnny Tran
+* What you did last: Studied materials covered, made trigger for p2, and studied VisualForce material
+* Plans for today: start on VisualForce page for p2 and testing for trigger
+* Roadblocks: none
+
+## Alfred Do
+* What you did last: Studied for ADM cert and studied VisualForce material
+* Plans for today: finish ADM exam and work on P2
+* Roadblocks: none
+
+## Nam Phan
+* What you did last: Worked on VisualForce for p2 and P2 trigger
+* Plans for today: Use testing for p2 trigger and VisualForce
+* Roadblocks: Testing for dynamic component of VisualForce
 
 
