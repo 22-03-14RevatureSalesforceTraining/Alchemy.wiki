@@ -6,9 +6,9 @@
 * **Roadblocks:** None
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Studied a little bit for QC
+* **Plans for today:** Assignments, work on portfolio, and get more programming practice in, specifically controllers, extensions, and testing.
+* **Roadblocks:** None so far.
 
 **Mark Snyder**
 * **What you did last:** Quizzes, worked on portfolio
