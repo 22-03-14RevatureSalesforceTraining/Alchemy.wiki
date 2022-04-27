@@ -34,34 +34,34 @@
 ## 04/27/2022
 
 **Chris Pavur**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Studied LWC
+* **Plans for today:** continue studying LWC and portfolio
+* **Roadblocks:** Need to know what Pokedexes are.
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Worked on portfolio, and studied some LWC
+* **Plans for today:** Work on portfolio, Pokedex Aura wireframe.
+* **Roadblocks:** None
 
 **Mark Snyder**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Portfolio
+* **Plans for today:** Finish portfolio, study for PD1
+* **Roadblocks:** None
 
 **Daniel Alcala**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Worked on portfolio
+* **Plans for today:** working on a portfolio, trailheads
+* **Roadblocks:** no roadblocks
 
 **Johnny Tran**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** Worked on portfolio
+* **Plans for today:** Finish portfolio, work on trailheads for aura component
+* **Roadblocks:** none
 
 **Alfred Do**
-* **What you did last:**
-* **Plans for today:** 
-* **Roadblocks:**
+* **What you did last:** worked on the portfolio, went over LWC
+* **Plans for today:** do current assignments
+* **Roadblocks:** None
 
 ## 04/28/2022
 
