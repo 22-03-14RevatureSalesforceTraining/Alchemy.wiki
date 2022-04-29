@@ -98,6 +98,38 @@
 ## 04/29/2022
 
 **Chris Pavur**
+* **What you did last:** worked on lookup stats and image component, read up and learn
+* **Plans for today:** finish lookup stats and image component, and do trail heads on aura.
+* **Roadblocks:** trying to call from api, 
+
+**Nam Phan**
+* **What you did last:** 
+* **Plans for today:** 
+* **Roadblocks:** 
+
+**Mark Snyder**
+* **What you did last:** finished looking up and needing manifest package.xml for vscode, tried to look up API, and studied a little bit on PD1 exam
+* **Plans for today:** try and do an api call in your own org and try to get it figured out.
+* **Roadblocks:** No serious roadblocks, in figuring out how to do the API call.
+
+**Daniel Alcala**
+* **What you did last:** worked on learning more aura and did some trail heads. Finished looking up harness, learned some more aura
+* **Plans for today:** Plans for today more trailhead on the aura, and work on a new card
+* **Roadblocks:** not enough knowledge of aura.
+
+**Johnny Tran**
+* **What you did last:** Did some lookup for PokeAPI for aura, did more trailhead for aura components
+* **Plans for today:** get a working api call
+* **Roadblocks:** not sure what files are used as what for the aura.
+
+**Alfred Do**
+* **What you did last:** getting more familiar with aura
+* **Plans for today:** hopefully get a successful api call
+* **Roadblocks:** not able to make api call.
+
+## 04/30/2022
+
+**Chris Pavur**
 * **What you did last:** 
 * **Plans for today:** 
 * **Roadblocks:** 
