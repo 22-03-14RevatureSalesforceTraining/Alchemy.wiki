@@ -100,12 +100,12 @@
 **Chris Pavur**
 * **What you did last:** worked on lookup stats and image component, read up and learn
 * **Plans for today:** finish lookup stats and image component, and do trail heads on aura.
-* **Roadblocks:** trying to call from api, 
+* **Roadblocks:** trying to call from api,
 
 **Nam Phan**
-* **What you did last:** 
-* **Plans for today:** 
-* **Roadblocks:** 
+* **What you did last:** worked on main page lookup component, got input and buttons in
+* **Plans for today:** plan on getting api call finished
+* **Roadblocks:** understanding how apis are called and how components communicate with each other.
 
 **Mark Snyder**
 * **What you did last:** finished looking up and needing manifest package.xml for vscode, tried to look up API, and studied a little bit on PD1 exam
