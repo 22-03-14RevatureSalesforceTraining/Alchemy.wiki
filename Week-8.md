@@ -1,4 +1,4 @@
-05/02/2022
+**05/02/2022
 
 Chris Pavur
 
@@ -36,8 +36,7 @@ What you did last: Footer component for Hackathon
 Plans for today: finish component + understand Aura knowledge.
 Roadblocks: Not too much knowledge on Aura handler.
 
-------------------------------------------------------------------
-5/3/2022
+**5/3/2022
 
 Chris Pavur
 
