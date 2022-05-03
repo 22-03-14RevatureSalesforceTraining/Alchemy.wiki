@@ -1,4 +1,4 @@
-## 04/18/22
+## 04/18/2022
 
 **Chris Pavur**
 * What you did last: Met up with team to study for qc and studied for adm retake
@@ -30,7 +30,7 @@
 * Plans for today: Finish Custom app, start on triggers, and complete quizzes
 * Roadblocks: none
 
-## 04/19/22
+## 04/19/2022
 
 **Chris Pavur**
 * What you did last: quizzes, completed assigned trailheads, worked on p2, studied for ADM cert
@@ -62,7 +62,7 @@
 * Plans for today: Complete Apex trigger/autolaunch flow, quizzes
 * Roadblocks: none
 
-## 04/20/22
+## 04/20/2022
 
 **Chris Pavur**
 * What you did last: Worked on p2, quizzes, and studying for ADM cert
@@ -94,7 +94,7 @@
 * Plans for today: finish visualforce page, trigger, pickup new p2 requirement 
 * Roadblocks: none
 
-## 04/21/22
+## 04/21/2022
 
 **Chris Pavur**
 * What you did last: Studied for ADM cert and worked on Trailheads assigned
@@ -126,7 +126,7 @@
 * Plans for today:  Finish testing for Trigger and platform events
 * Roadblocks: none
 
-## 04/22/22
+## 04/22/2022
 
 **Chris Pavur**
 * What you did last: Worked on trigger for P2 and Studied for ADM cert
