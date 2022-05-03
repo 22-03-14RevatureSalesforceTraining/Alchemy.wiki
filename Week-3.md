@@ -1,4 +1,4 @@
-# 3/28/2022
+## 03/28/2022
 
 Chris Pavur
 What you did last: Worked on trailhead badges, going over notes for QC. Met with teammates for QC studying.
@@ -30,7 +30,7 @@ What you did last: Worked on most of the trail head, took a lot of notes. to tog
 Plans for today: Finish up the last bit of trail head, start work on project 1.
 Roadblocks: N/A
 
-# 3/29/2022
+## 03/29/2022
 
 Chris Pavur
 What you did last: Did quizzes, documentation on Salesforce website.
@@ -62,7 +62,7 @@ What you did last: Some of the quizzes, finished flow builder.
 Plans for today: Finish last two modules, project 1, finish quizzes.
 Roadblocks: N/A
 
-# 3/30/2022
+## 03/30/2022
 
 Chris Pavur
 What you did last: Did badges, completed ERD, fixed up notes.
@@ -94,7 +94,7 @@ What you did last: Completed ERD and quizzes.
 Plans for today: Need to catch up on the trailheads, just a few more badges. Start on project 1.
 Roadblocks: N/A
 
-# 3/31/2022
+## 03/31/2022
 
 Chris Pavur
 What you did last: Redid ERD, trail head badges. Looked over videos for project 1.
@@ -126,7 +126,7 @@ What you did last: Fixed ERD, did trailhead assignments, looked over Project 1.
 Plans for today: Do more Project 1 with setting up playground.
 Roadblocks: N/A
 
-# 4/1/2022
+## 04/1/2022
 
 Chris Pavur
 What you did last: More trailheads, went over some of the notes from yesterday.
