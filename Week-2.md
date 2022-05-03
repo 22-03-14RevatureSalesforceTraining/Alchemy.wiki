@@ -1,7 +1,5 @@
-Daily Stand-up Wiki
----------------------
-03/21/2022
----------------------
+## 03/21/2022
+
 Chris Pavur
 
 What you did last: Started Project 0, reviewed notes.
@@ -51,8 +49,8 @@ Plans for today: Project 0, RevPro quizzes, trail head badges
 Roadblocks: constant updates, first time working with javaScript
 
 
-3/22/2022
--------------------------------------------------------------------------
+## 03/22/2022
+
 Chris Pavur
 
 What you did last: Finished P0, finished Powerpoint + uploaded all to branch in github
@@ -101,8 +99,8 @@ Plans for today: present project 0
  
 Roadblocks: None
 
-3/23/2022
--------------------------------------------------------------------------
+## 03/23/2022
+
 Chris Pavur
 
 What you did last: Started Trailhead assignments, reviewed lecture notes
@@ -151,8 +149,8 @@ Plans for today: continuing trailhead assignments
 
 Roadblocks: Just matter of learning and taking in all necessary info
 
-3/24/2022
---------------------------------------------------------------------------------
+## 03/24/2022
+
 Chris Pavur
 
 What you did last: Data modeling trailhead, more review
@@ -201,8 +199,8 @@ Plans for today: More assigned trail head
 
 Roadblocks: No roadblocks
 
-3/25/2022
-------------------------------------------------------------------------
+## 03/25/2022
+
 
 Chris Pavur
 
