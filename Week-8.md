@@ -35,3 +35,42 @@ Alfred Do
 What you did last: Footer component for Hackathon
 Plans for today: finish component + understand Aura knowledge.
 Roadblocks: Not too much knowledge on Aura handler.
+
+------------------------------------------------------------------
+5/3/2022
+
+Chris Pavur
+
+What you did last: Hackathon project work, study more about aura
+Plans for today: QC, Presentation for hackathon
+Roadblocks: Need to understand more of the complex requirements for aura
+
+Nam Phan
+
+What you did last: Hackathon project, studied for QC
+Plans for today: QC, Presentation
+Roadblocks: None 
+
+Mark Snyder
+
+What you did last: Hackathon project
+Plans for today: QC, Presentation, study for PB1
+Roadblocks: Need more sleep other than that none.
+
+Daniel Alcala
+
+What you did last: Hackathon project
+Plans for today: Presentation, QC, trailheads
+Roadblocks: None
+
+Johnny Tran
+
+What you did last: Hackathon project
+Plans for today: QC, Presentation
+Roadblocks: Solving Alfred's footer search button for project
+
+Alfred Do
+
+What you did last: Hackathon project
+Plans for today: QC, Presentation
+Roadblocks: None; Need more sleep too
