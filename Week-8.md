@@ -73,8 +73,8 @@ Alfred Do
 What you did last: Hackathon project
 Plans for today: QC, Presentation
 Roadblocks: None; Need more sleep too
------------------------------------------
-5/4/2022
+
+## 5/4/2022
 
 Chris Pavur
 
