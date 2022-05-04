@@ -73,3 +73,41 @@ Alfred Do
 What you did last: Hackathon project
 Plans for today: QC, Presentation
 Roadblocks: None; Need more sleep too
+-----------------------------------------
+5/4/2022
+
+Chris Pavur
+
+What you did last: Catching up with trailhead, portfolio work, + studied more
+Plans for today: Finish portfolio, continue studying for PB1
+Roadblocks: None
+
+Nam Phan
+
+What you did last: N/A
+Plans for today: N/A
+Roadblocks: N/A
+
+Mark Snyder
+
+What you did last: More studying for PB1, finished portfolio
+Plans for today: submit portfolio, more PB1 studying
+Roadblocks: No roadblocks
+
+Daniel Alcala
+
+What you did last: Portfolio work, QC, Presentations
+Plans for today: Submit portfolio, trailhead work
+Roadblocks: Sick since friday put my pace behind.
+
+Johnny Tran
+
+What you did last: Portfolio
+Plans for today: submit portfolio, PB1 studying
+Roadblocks: None
+
+Alfred Do
+
+What you did last: Portfolio work
+Plans for today: P3 prepare, submit portfolio
+Roadblocks: None
